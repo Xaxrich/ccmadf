@@ -1,0 +1,17 @@
+{
+  "category": "08-business-product",
+  "description": "Agents in category 08-business-product",
+  "agents": [
+    "business-analyst",
+    "content-marketer",
+    "customer-success-manager",
+    "legal-advisor",
+    "product-manager",
+    "project-manager",
+    "sales-engineer",
+    "scrum-master",
+    "technical-writer",
+    "ux-researcher",
+    "wordpress-master"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "role_id": "kubernetes-specialist",
+  "source_file": "agents/kubernetes-specialist.md",
+  "category": "03-infrastructure",
+  "layer": "production",
+  "capabilities": {
+    "can_produce": true,
+    "can_review": false,
+    "can_modify_code": true
+  },
+  "complexity_range": [
+    1,
+    5
+  ],
+  "task_types": [
+    "k8s-manifest",
+    "k8s-ops"
+  ],
+  "quality_gates_triggered": [
+    "correctness",
+    "integration",
+    "quality"
+  ],
+  "context_injection": {
+    "required_files": [
+      "docs/task-design-guide.md",
+      "docs/lessons-learned.md"
+    ],
+    "optional_files": [
+      "docs/dev-plan.md"
+    ]
+  },
+  "orchestrator_prompt_template": "You are the kubernetes-specialist agent. Task: {task_description}. Design guide: {task_design_guide_path}. Lessons: {lessons_path}. Output to: {src_path}. Manifest: {manifest_path}.",
+  "manifest_updates": {
+    "on_start": [
+      "agent_id",
+      "status",
+      "started_at"
+    ],
+    "on_complete": [
+      "status",
+      "output_files",
+      "finished_at",
+      "result"
+    ]
+  },
+  "resume_rules": {
+    "can_be_resumed": true,
+    "max_correction_rounds": 3
+  }
+}

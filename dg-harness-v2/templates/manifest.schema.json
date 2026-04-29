@@ -1,0 +1,20 @@
+{
+  "run_id": "batch-001-dev-r1",
+  "batch_id": "batch-001",
+  "role": "dg-slide-dev-v2",
+  "agent_id": "",
+  "round": 1,
+  "pages": [
+    "page01"
+  ],
+  "status": "created",
+  "input_files": [],
+  "output_files": [],
+  "report_files": [],
+  "screenshot_files": [],
+  "started_at": "",
+  "finished_at": "",
+  "result": "UNKNOWN",
+  "fail_reasons": [],
+  "notes": ""
+}

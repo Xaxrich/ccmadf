@@ -1,0 +1,18 @@
+{
+  "category": "07-specialized-domains",
+  "description": "Agents in category 07-specialized-domains",
+  "agents": [
+    "api-documenter",
+    "blockchain-developer",
+    "embedded-systems",
+    "fintech-engineer",
+    "game-developer",
+    "iot-engineer",
+    "m365-admin",
+    "mobile-app-developer",
+    "payment-integration",
+    "quant-analyst",
+    "risk-manager",
+    "seo-specialist"
+  ]
+}

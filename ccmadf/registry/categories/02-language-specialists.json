@@ -1,0 +1,33 @@
+{
+  "category": "02-language-specialists",
+  "description": "Agents in category 02-language-specialists",
+  "agents": [
+    "angular-architect",
+    "cpp-pro",
+    "csharp-developer",
+    "django-developer",
+    "dotnet-core-expert",
+    "dotnet-framework-4.8-expert",
+    "elixir-expert",
+    "erlang-expert",
+    "flutter-expert",
+    "golang-pro",
+    "java-architect",
+    "javascript-pro",
+    "kotlin-specialist",
+    "laravel-specialist",
+    "nextjs-developer",
+    "php-pro",
+    "powershell-5.1-expert",
+    "powershell-7-expert",
+    "python-pro",
+    "rails-expert",
+    "react-specialist",
+    "rust-engineer",
+    "spring-boot-engineer",
+    "sql-pro",
+    "swift-expert",
+    "typescript-pro",
+    "vue-expert"
+  ]
+}

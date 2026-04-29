@@ -1,0 +1,54 @@
+{
+  "role_id": "performance-engineer",
+  "source_file": "agents/performance-engineer.md",
+  "category": "04-quality-security",
+  "layer": "quality",
+  "capabilities": {
+    "can_produce": true,
+    "can_review": true,
+    "can_modify_code": false
+  },
+  "complexity_range": [
+    1,
+    5
+  ],
+  "task_types": [
+    "performance-optimization",
+    "profiling"
+  ],
+  "quality_gates_triggered": [
+    "correctness",
+    "structural",
+    "security",
+    "integration",
+    "quality",
+    "acceptance"
+  ],
+  "context_injection": {
+    "required_files": [
+      "docs/task-design-guide.md",
+      "docs/lessons-learned.md"
+    ],
+    "optional_files": [
+      "docs/dev-plan.md"
+    ]
+  },
+  "orchestrator_prompt_template": "You are the performance-engineer agent. Task: {task_description}. Design guide: {task_design_guide_path}. Lessons: {lessons_path}. Output to: {src_path}. Manifest: {manifest_path}.",
+  "manifest_updates": {
+    "on_start": [
+      "agent_id",
+      "status",
+      "started_at"
+    ],
+    "on_complete": [
+      "status",
+      "output_files",
+      "finished_at",
+      "result"
+    ]
+  },
+  "resume_rules": {
+    "can_be_resumed": true,
+    "max_correction_rounds": 3
+  }
+}

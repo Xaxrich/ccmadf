@@ -1,0 +1,19 @@
+{
+  "category": "06-developer-experience",
+  "description": "Agents in category 06-developer-experience",
+  "agents": [
+    "build-engineer",
+    "cli-developer",
+    "dependency-manager",
+    "documentation-engineer",
+    "dx-optimizer",
+    "git-workflow-manager",
+    "legacy-modernizer",
+    "mcp-developer",
+    "powershell-module-architect",
+    "powershell-ui-architect",
+    "refactoring-specialist",
+    "slack-expert",
+    "tooling-engineer"
+  ]
+}

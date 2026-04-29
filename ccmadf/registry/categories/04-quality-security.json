@@ -1,0 +1,22 @@
+{
+  "category": "04-quality-security",
+  "description": "Agents in category 04-quality-security",
+  "agents": [
+    "accessibility-tester",
+    "ad-security-reviewer",
+    "architect-reviewer",
+    "browser-debugger",
+    "chaos-engineer",
+    "code-reviewer",
+    "compliance-auditor",
+    "debugger",
+    "error-detective",
+    "penetration-tester",
+    "performance-engineer",
+    "powershell-security-hardening",
+    "qa-expert",
+    "reviewer",
+    "security-auditor",
+    "test-automator"
+  ]
+}

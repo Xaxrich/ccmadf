@@ -1,0 +1,18 @@
+{
+  "category": "05-data-ai",
+  "description": "Agents in category 05-data-ai",
+  "agents": [
+    "ai-engineer",
+    "data-analyst",
+    "data-engineer",
+    "data-scientist",
+    "database-optimizer",
+    "llm-architect",
+    "machine-learning-engineer",
+    "ml-engineer",
+    "mlops-engineer",
+    "nlp-engineer",
+    "postgres-pro",
+    "prompt-engineer"
+  ]
+}

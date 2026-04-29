@@ -1,0 +1,13 @@
+{
+  "category": "10-research-analysis",
+  "description": "Agents in category 10-research-analysis",
+  "agents": [
+    "competitive-analyst",
+    "data-researcher",
+    "docs-researcher",
+    "market-researcher",
+    "research-analyst",
+    "search-specialist",
+    "trend-analyst"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "category": "01-core-development",
+  "description": "Agents in category 01-core-development",
+  "agents": [
+    "api-designer",
+    "backend-developer",
+    "code-mapper",
+    "electron-pro",
+    "frontend-developer",
+    "fullstack-developer",
+    "graphql-architect",
+    "microservices-architect",
+    "mobile-developer",
+    "ui-designer",
+    "ui-fixer",
+    "websocket-engineer"
+  ]
+}

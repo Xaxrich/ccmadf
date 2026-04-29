@@ -1,0 +1,16 @@
+{
+  "category": "09-meta-orchestration",
+  "description": "Agents in category 09-meta-orchestration",
+  "agents": [
+    "agent-installer",
+    "agent-organizer",
+    "context-manager",
+    "error-coordinator",
+    "it-ops-orchestrator",
+    "knowledge-synthesizer",
+    "multi-agent-coordinator",
+    "performance-monitor",
+    "task-distributor",
+    "workflow-orchestrator"
+  ]
+}

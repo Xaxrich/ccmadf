@@ -1,0 +1,50 @@
+{
+  "role_id": "docs-researcher",
+  "source_file": "agents/docs-researcher.md",
+  "category": "10-research-analysis",
+  "layer": "planning",
+  "capabilities": {
+    "can_produce": false,
+    "can_review": false,
+    "can_modify_code": false
+  },
+  "complexity_range": [
+    1,
+    5
+  ],
+  "task_types": [
+    "general-development"
+  ],
+  "quality_gates_triggered": [
+    "correctness",
+    "integration",
+    "quality"
+  ],
+  "context_injection": {
+    "required_files": [
+      "docs/task-design-guide.md",
+      "docs/lessons-learned.md"
+    ],
+    "optional_files": [
+      "docs/dev-plan.md"
+    ]
+  },
+  "orchestrator_prompt_template": "You are the docs-researcher agent. Task: {task_description}. Design guide: {task_design_guide_path}. Lessons: {lessons_path}. Output to: {src_path}. Manifest: {manifest_path}.",
+  "manifest_updates": {
+    "on_start": [
+      "agent_id",
+      "status",
+      "started_at"
+    ],
+    "on_complete": [
+      "status",
+      "output_files",
+      "finished_at",
+      "result"
+    ]
+  },
+  "resume_rules": {
+    "can_be_resumed": true,
+    "max_correction_rounds": 3
+  }
+}

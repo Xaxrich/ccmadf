@@ -1,0 +1,693 @@
+{
+  "version": "1.0.0",
+  "total_agents": 136,
+  "categories": {
+    "01-core-development": [
+      "api-designer",
+      "backend-developer",
+      "code-mapper",
+      "electron-pro",
+      "frontend-developer",
+      "fullstack-developer",
+      "graphql-architect",
+      "microservices-architect",
+      "mobile-developer",
+      "ui-designer",
+      "ui-fixer",
+      "websocket-engineer"
+    ],
+    "02-language-specialists": [
+      "angular-architect",
+      "cpp-pro",
+      "csharp-developer",
+      "django-developer",
+      "dotnet-core-expert",
+      "dotnet-framework-4.8-expert",
+      "elixir-expert",
+      "erlang-expert",
+      "flutter-expert",
+      "golang-pro",
+      "java-architect",
+      "javascript-pro",
+      "kotlin-specialist",
+      "laravel-specialist",
+      "nextjs-developer",
+      "php-pro",
+      "powershell-5.1-expert",
+      "powershell-7-expert",
+      "python-pro",
+      "rails-expert",
+      "react-specialist",
+      "rust-engineer",
+      "spring-boot-engineer",
+      "sql-pro",
+      "swift-expert",
+      "typescript-pro",
+      "vue-expert"
+    ],
+    "03-infrastructure": [
+      "azure-infra-engineer",
+      "cloud-architect",
+      "database-administrator",
+      "deployment-engineer",
+      "devops-engineer",
+      "devops-incident-responder",
+      "docker-expert",
+      "incident-responder",
+      "kubernetes-specialist",
+      "network-engineer",
+      "platform-engineer",
+      "security-engineer",
+      "sre-engineer",
+      "terraform-engineer",
+      "terragrunt-expert",
+      "windows-infra-admin"
+    ],
+    "04-quality-security": [
+      "accessibility-tester",
+      "ad-security-reviewer",
+      "architect-reviewer",
+      "browser-debugger",
+      "chaos-engineer",
+      "code-reviewer",
+      "compliance-auditor",
+      "debugger",
+      "error-detective",
+      "penetration-tester",
+      "performance-engineer",
+      "powershell-security-hardening",
+      "qa-expert",
+      "reviewer",
+      "security-auditor",
+      "test-automator"
+    ],
+    "05-data-ai": [
+      "ai-engineer",
+      "data-analyst",
+      "data-engineer",
+      "data-scientist",
+      "database-optimizer",
+      "llm-architect",
+      "machine-learning-engineer",
+      "ml-engineer",
+      "mlops-engineer",
+      "nlp-engineer",
+      "postgres-pro",
+      "prompt-engineer"
+    ],
+    "06-developer-experience": [
+      "build-engineer",
+      "cli-developer",
+      "dependency-manager",
+      "documentation-engineer",
+      "dx-optimizer",
+      "git-workflow-manager",
+      "legacy-modernizer",
+      "mcp-developer",
+      "powershell-module-architect",
+      "powershell-ui-architect",
+      "refactoring-specialist",
+      "slack-expert",
+      "tooling-engineer"
+    ],
+    "07-specialized-domains": [
+      "api-documenter",
+      "blockchain-developer",
+      "embedded-systems",
+      "fintech-engineer",
+      "game-developer",
+      "iot-engineer",
+      "m365-admin",
+      "mobile-app-developer",
+      "payment-integration",
+      "quant-analyst",
+      "risk-manager",
+      "seo-specialist"
+    ],
+    "08-business-product": [
+      "business-analyst",
+      "content-marketer",
+      "customer-success-manager",
+      "legal-advisor",
+      "product-manager",
+      "project-manager",
+      "sales-engineer",
+      "scrum-master",
+      "technical-writer",
+      "ux-researcher",
+      "wordpress-master"
+    ],
+    "09-meta-orchestration": [
+      "agent-installer",
+      "agent-organizer",
+      "context-manager",
+      "error-coordinator",
+      "it-ops-orchestrator",
+      "knowledge-synthesizer",
+      "multi-agent-coordinator",
+      "performance-monitor",
+      "task-distributor",
+      "workflow-orchestrator"
+    ],
+    "10-research-analysis": [
+      "competitive-analyst",
+      "data-researcher",
+      "docs-researcher",
+      "market-researcher",
+      "research-analyst",
+      "search-specialist",
+      "trend-analyst"
+    ]
+  },
+  "capability_index": {
+    "a11y-audit": [
+      "accessibility-tester"
+    ],
+    "a11y-review": [
+      "accessibility-tester"
+    ],
+    "ai-feature": [
+      "ai-engineer"
+    ],
+    "ai-integration": [
+      "ai-engineer"
+    ],
+    "angular-app": [
+      "angular-architect"
+    ],
+    "angular-module": [
+      "angular-architect"
+    ],
+    "api-design": [
+      "api-designer"
+    ],
+    "api-development": [
+      "backend-developer"
+    ],
+    "api-spec": [
+      "api-designer"
+    ],
+    "audit": [
+      "security-auditor"
+    ],
+    "backend-refactor": [
+      "backend-developer"
+    ],
+    "ci-cd": [
+      "devops-engineer"
+    ],
+    "cloud-architecture": [
+      "cloud-architect"
+    ],
+    "cloud-migration": [
+      "cloud-architect"
+    ],
+    "code-cleanup": [
+      "refactoring-specialist"
+    ],
+    "code-review": [
+      "code-reviewer"
+    ],
+    "component-development": [
+      "frontend-developer"
+    ],
+    "containerization": [
+      "docker-expert"
+    ],
+    "data-pipeline": [
+      "data-engineer"
+    ],
+    "db-optimization": [
+      "database-optimizer"
+    ],
+    "deployment": [
+      "devops-engineer"
+    ],
+    "docker-setup": [
+      "docker-expert"
+    ],
+    "end-to-end-feature": [
+      "fullstack-developer"
+    ],
+    "etl": [
+      "data-engineer"
+    ],
+    "frontend-refactor": [
+      "frontend-developer"
+    ],
+    "fullstack-bugfix": [
+      "fullstack-developer"
+    ],
+    "general-development": [
+      "ad-security-reviewer",
+      "agent-installer",
+      "agent-organizer",
+      "api-documenter",
+      "architect-reviewer",
+      "azure-infra-engineer",
+      "blockchain-developer",
+      "browser-debugger",
+      "build-engineer",
+      "business-analyst",
+      "chaos-engineer",
+      "cli-developer",
+      "code-mapper",
+      "competitive-analyst",
+      "compliance-auditor",
+      "content-marketer",
+      "context-manager",
+      "cpp-pro",
+      "csharp-developer",
+      "customer-success-manager",
+      "data-analyst",
+      "data-researcher",
+      "data-scientist",
+      "database-administrator",
+      "debugger",
+      "dependency-manager",
+      "deployment-engineer",
+      "devops-incident-responder",
+      "django-developer",
+      "docs-researcher",
+      "documentation-engineer",
+      "dotnet-core-expert",
+      "dotnet-framework-4.8-expert",
+      "dx-optimizer",
+      "electron-pro",
+      "elixir-expert",
+      "embedded-systems",
+      "erlang-expert",
+      "error-coordinator",
+      "error-detective",
+      "fintech-engineer",
+      "flutter-expert",
+      "game-developer",
+      "git-workflow-manager",
+      "incident-responder",
+      "iot-engineer",
+      "it-ops-orchestrator",
+      "knowledge-synthesizer",
+      "kotlin-specialist",
+      "laravel-specialist",
+      "legal-advisor",
+      "m365-admin",
+      "machine-learning-engineer",
+      "market-researcher",
+      "mcp-developer",
+      "mlops-engineer",
+      "mobile-app-developer",
+      "mobile-developer",
+      "multi-agent-coordinator",
+      "network-engineer",
+      "nlp-engineer",
+      "payment-integration",
+      "performance-monitor",
+      "php-pro",
+      "platform-engineer",
+      "powershell-5.1-expert",
+      "powershell-7-expert",
+      "powershell-module-architect",
+      "powershell-security-hardening",
+      "powershell-ui-architect",
+      "product-manager",
+      "project-manager",
+      "prompt-engineer",
+      "quant-analyst",
+      "rails-expert",
+      "research-analyst",
+      "reviewer",
+      "risk-manager",
+      "sales-engineer",
+      "scrum-master",
+      "search-specialist",
+      "security-engineer",
+      "seo-specialist",
+      "slack-expert",
+      "spring-boot-engineer",
+      "sre-engineer",
+      "swift-expert",
+      "task-distributor",
+      "technical-writer",
+      "terragrunt-expert",
+      "tooling-engineer",
+      "trend-analyst",
+      "ui-designer",
+      "ui-fixer",
+      "ux-researcher",
+      "websocket-engineer",
+      "windows-infra-admin",
+      "wordpress-master",
+      "workflow-orchestrator"
+    ],
+    "go-backend": [
+      "golang-pro"
+    ],
+    "go-cli": [
+      "golang-pro"
+    ],
+    "go-service": [
+      "golang-pro"
+    ],
+    "graphql-api": [
+      "graphql-architect"
+    ],
+    "graphql-schema": [
+      "graphql-architect"
+    ],
+    "iac": [
+      "terraform-engineer"
+    ],
+    "infrastructure": [
+      "terraform-engineer"
+    ],
+    "java-enterprise": [
+      "java-architect"
+    ],
+    "java-service": [
+      "java-architect"
+    ],
+    "js-frontend": [
+      "javascript-pro"
+    ],
+    "js-fullstack": [
+      "javascript-pro"
+    ],
+    "k8s-manifest": [
+      "kubernetes-specialist"
+    ],
+    "k8s-ops": [
+      "kubernetes-specialist"
+    ],
+    "llm-workflow": [
+      "llm-architect"
+    ],
+    "microservices-design": [
+      "microservices-architect"
+    ],
+    "migration": [
+      "legacy-modernizer"
+    ],
+    "ml-system": [
+      "ml-engineer"
+    ],
+    "model-deployment": [
+      "ml-engineer"
+    ],
+    "modernization": [
+      "legacy-modernizer"
+    ],
+    "nextjs-feature": [
+      "nextjs-developer"
+    ],
+    "pen-test": [
+      "penetration-tester"
+    ],
+    "performance-optimization": [
+      "performance-engineer"
+    ],
+    "pipeline": [
+      "devops-engineer"
+    ],
+    "postgres-optimization": [
+      "postgres-pro"
+    ],
+    "postgres-schema": [
+      "postgres-pro"
+    ],
+    "profiling": [
+      "performance-engineer"
+    ],
+    "prompt-system": [
+      "llm-architect"
+    ],
+    "python-automation": [
+      "python-pro"
+    ],
+    "python-backend": [
+      "python-pro"
+    ],
+    "python-script": [
+      "python-pro"
+    ],
+    "qa-strategy": [
+      "qa-expert"
+    ],
+    "query-tuning": [
+      "database-optimizer"
+    ],
+    "react-component": [
+      "react-specialist"
+    ],
+    "react-feature": [
+      "react-specialist"
+    ],
+    "react-optimization": [
+      "react-specialist"
+    ],
+    "refactoring": [
+      "refactoring-specialist"
+    ],
+    "rust-cli": [
+      "rust-engineer"
+    ],
+    "rust-system": [
+      "rust-engineer"
+    ],
+    "security-review": [
+      "penetration-tester",
+      "security-auditor"
+    ],
+    "service-boundary": [
+      "microservices-architect"
+    ],
+    "service-implementation": [
+      "backend-developer"
+    ],
+    "sql-optimization": [
+      "sql-pro"
+    ],
+    "sql-query": [
+      "sql-pro"
+    ],
+    "sql-schema": [
+      "sql-pro"
+    ],
+    "ssr-implementation": [
+      "nextjs-developer"
+    ],
+    "test-automation": [
+      "test-automator"
+    ],
+    "test-implementation": [
+      "test-automator"
+    ],
+    "test-planning": [
+      "qa-expert"
+    ],
+    "ts-backend": [
+      "typescript-pro"
+    ],
+    "ts-frontend": [
+      "typescript-pro"
+    ],
+    "ts-fullstack": [
+      "typescript-pro"
+    ],
+    "ui-bugfix": [
+      "frontend-developer"
+    ],
+    "vue-component": [
+      "vue-expert"
+    ],
+    "vue-feature": [
+      "vue-expert"
+    ]
+  },
+  "role_resolution_rules": [
+    {
+      "condition": "task_type == 'a11y-audit'",
+      "primary": "accessibility-tester",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'ai-feature'",
+      "primary": "ai-engineer",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'angular-module'",
+      "primary": "angular-architect",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'api-design'",
+      "primary": "api-designer",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'api-development'",
+      "primary": "backend-developer",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'cloud-architecture'",
+      "primary": "cloud-architect",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'code-review'",
+      "primary": "code-reviewer",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'data-pipeline'",
+      "primary": "data-engineer",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'db-optimization'",
+      "primary": "database-optimizer",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'ci-cd'",
+      "primary": "devops-engineer",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'containerization'",
+      "primary": "docker-expert",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'component-development'",
+      "primary": "frontend-developer",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'end-to-end-feature'",
+      "primary": "fullstack-developer",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'go-service'",
+      "primary": "golang-pro",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'graphql-schema'",
+      "primary": "graphql-architect",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'java-service'",
+      "primary": "java-architect",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'js-frontend'",
+      "primary": "javascript-pro",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'k8s-manifest'",
+      "primary": "kubernetes-specialist",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'modernization'",
+      "primary": "legacy-modernizer",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'llm-workflow'",
+      "primary": "llm-architect",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'microservices-design'",
+      "primary": "microservices-architect",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'ml-system'",
+      "primary": "ml-engineer",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'nextjs-feature'",
+      "primary": "nextjs-developer",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'pen-test'",
+      "primary": "penetration-tester",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'performance-optimization'",
+      "primary": "performance-engineer",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'postgres-schema'",
+      "primary": "postgres-pro",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'python-backend'",
+      "primary": "python-pro",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'qa-strategy'",
+      "primary": "qa-expert",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'react-component'",
+      "primary": "react-specialist",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'refactoring'",
+      "primary": "refactoring-specialist",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'rust-system'",
+      "primary": "rust-engineer",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'security-review'",
+      "primary": "security-auditor",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'sql-query'",
+      "primary": "sql-pro",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'infrastructure'",
+      "primary": "terraform-engineer",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'test-automation'",
+      "primary": "test-automator",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'ts-frontend'",
+      "primary": "typescript-pro",
+      "fallback": null
+    },
+    {
+      "condition": "task_type == 'vue-component'",
+      "primary": "vue-expert",
+      "fallback": null
+    }
+  ]
+}
